@@ -1,0 +1,4 @@
+stern_cc_gpu
+*.o
+*.risgpu
+*.out
